@@ -1,0 +1,4 @@
+package com.ra.btvnsession5.model.entity;
+
+public class Course {
+}
